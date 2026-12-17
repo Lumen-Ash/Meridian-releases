@@ -1,11 +1,11 @@
 {
-  "version": "1.0.1",
-  "date": "2026-11-20T02:52:23.4628810+00:00",
-  "url": "https://github.com/Lumen-Ash/Meridian-releases/releases/download/v1.0.1/Meridian-Setup-1.0.1.exe",
-  "size": 57942865,
-  "sha256": "086f2dfbcf8c6bc1ff36ac4007c819c3db383cd02c93d90a38209e7c8f45aa5f",
+  "version": "1.1.0",
+  "date": "2026-12-17T16:15:53.1258249+00:00",
+  "url": "https://github.com/Lumen-Ash/Meridian-releases/releases/download/v1.1.0/Meridian-Setup-1.1.0.exe",
+  "size": 58026809,
+  "sha256": "b6de23a5150031d6dba09d9621f8a21d09b0cf5d4ddf0bac8e1d8d173a47aff8",
   "notes": {
-    "es": "Parche 1.0.1.\n\n- Al pulsar la notificación «Hay una versión nueva» te lleva a Configuración, a la sección Actualizaciones, y resalta el botón Actualizar. El texto ahora dice «Pulsa aquí para actualizar».\n- Solo hay como mucho un aviso de actualización: se retiran los de versiones ya instaladas y uno nuevo sustituye al anterior.",
-    "en": "Patch 1.0.1.\n\n- Clicking the “A new version is available” notification takes you to Settings, to the Updates section, and highlights the Update button. The text now reads “Click here to update”.\n- There is at most one update notice: notices for versions already installed are removed and a newer one replaces the earlier one."
+    "es": "Novedad: el Calendario.\n\n- Calendario por mes o por semana, siempre en tu hora, con el color de estado de cada alarma y la hora del cliente en la vista Semana.\n- Doble clic en un día o en una franja para crear una alarma con esa fecha ya puesta.\n- Arrastra una alarma para cambiarla de día o de hora: Meridian te enseña tu hora y la del cliente antes de moverla, y te avisa si el cliente estará fuera de horario.\n- Pulsa un día para ver sus alarmas y abrirlas en el CRM, atenderlas, posponerlas o editarlas. Con «Mostrar historial» ves también las atendidas y las perdidas.\n- Accesibilidad: todos los botones tienen nombre para los lectores de pantalla.\n- El fondo de las ventanas mantiene el color del tema, sea cual sea tu fondo de pantalla.\n- Al cambiar de tema con Meridian abierto, todo toma al momento los colores del tema nuevo, también los interruptores.\n- El calendario de los campos de fecha resalta el día de hoy y se lee mejor en Medianoche.\n- Corregido: el editor de alarma podía abrirse en «Tu hora» en lugar de «Hora del cliente», y cerrar la bienvenida con la X daba un error.",
+    "en": "New: the Calendar.\n\n- Calendar by month or by week, always in your time, with each alarm’s status color and the client time in the Week view.\n- Double-click a day or a time slot to create an alarm with that date already filled in.\n- Drag an alarm to change its day or time: Meridian shows you your time and the client time before moving it, and warns you if the client will be out of hours.\n- Click a day to see its alarms and open them in the CRM, attend, snooze or edit them. Turn on “Show history” to see attended and missed alarms too.\n- Accessibility: every button now has a name for screen readers.\n- The window background now keeps the theme color, whatever your desktop wallpaper is.\n- When you switch themes with Meridian open, everything takes the new theme colors right away, including the switches.\n- The calendar in date fields highlights today and is easier to read in the Midnight theme.\n- Fixed: the alarm editor could open in “Your time” instead of “Client time”, and closing the welcome window with the X caused an error."
   }
 }
